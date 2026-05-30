@@ -1,0 +1,14 @@
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\bin\Debug\net8.0\Corretor_Editor_Ortografico.exe
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\bin\Debug\net8.0\Corretor_Editor_Ortografico.deps.json
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\bin\Debug\net8.0\Corretor_Editor_Ortografico.runtimeconfig.json
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\bin\Debug\net8.0\Corretor_Editor_Ortografico.dll
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\bin\Debug\net8.0\Corretor_Editor_Ortografico.pdb
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.AssemblyInfoInputs.cache
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.AssemblyInfo.cs
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.csproj.CoreCompileInputs.cache
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.dll
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\refint\Corretor_Editor_Ortografico.dll
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.pdb
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\Corretor_Editor_Ortografico.genruntimeconfig.cache
+C:\Users\alexa\source\repos\Corretor_Editor_Ortografico\Corretor_Editor_Ortografico\obj\Debug\net8.0\ref\Corretor_Editor_Ortografico.dll

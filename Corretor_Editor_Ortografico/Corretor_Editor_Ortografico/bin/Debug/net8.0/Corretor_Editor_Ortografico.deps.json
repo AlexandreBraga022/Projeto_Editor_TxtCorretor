@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Corretor_Editor_Ortografico/1.0.0": {
+        "runtime": {
+          "Corretor_Editor_Ortografico.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Corretor_Editor_Ortografico/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
